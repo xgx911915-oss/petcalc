@@ -129,25 +129,6 @@ Free veterinary-sourced pet calculators covering age conversion, feeding, health
 
 ---
 
-## ⚙️ Tech
-
-- **Runtime:** Node.js (Express 4.x)
-- **Templating:** EJS
-- **Styling:** Inline dark-theme CSS (no frameworks)
-- **Analytics:** None — all calculators run client-side
-- **Deploy:** systemd service, nginx reverse proxy
-
-## Deploy
-
-```bash
-git clone https://github.com/xgx911915-oss/petcalc.git
-cd petcalc
-npm install
-node server.js
-```
-
-The app listens on port 5070. Set up nginx as a reverse proxy for production.
-
 ## License
 
 MIT
